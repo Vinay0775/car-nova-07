@@ -1,0 +1,535 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CarNova07 — Buy bespoke automotive decor, custom 7D mats, ambient lighting, seat covers, and premium car accessories online in Jaipur.">
+  <meta property="og:title" content="CarNova07 | Premium Car Decor & Accessories Store">
+  <meta property="og:description" content="Buy custom vehicle decor, interior styling, ambient LEDs, and doorstep installation in Jaipur.">
+  <meta name="theme-color" content="#05080d">
+  <title>CarNova07 — Premium Automotive Decor & Parts Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="client.css">
+</head>
+<body>
+  <div class="loader" id="loader" aria-label="Loading CarNova07 Store">
+    <div class="loader-mark">CN<span>07</span></div>
+    <div class="loader-line"><i></i></div>
+    <small>PRECISION IN MOTION</small>
+  </div>
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a class="logo" href="#top" aria-label="CarNova07 home">
+        <span class="logo-emblem"><span>CN</span><sup>07</sup></span>
+        <span class="logo-text">CAR<span>NOVA</span><sup>07</sup></span>
+      </a>
+      <nav class="desktop-nav d-none d-lg-flex" aria-label="Main navigation">
+        <a href="#collection">Products Store</a>
+        <a href="#atelier">Atelier</a>
+        <a href="#experience">Why Us</a>
+        <a href="#story">Instagram</a>
+        <a href="#process">Process</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="header-actions">
+        <a href="#collection" class="nav-cta button-pill magnetic d-none d-sm-inline-flex">
+          <span>Shop Accessories</span> <i class="fa-solid fa-cart-shopping"></i>
+        </a>
+        <button class="mobile-toggle d-lg-none" id="mobileMenuBtn" aria-label="Toggle navigation menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="drawer-backdrop" id="drawerBackdrop"></div>
+    <div class="drawer-content">
+      <div class="drawer-header">
+        <a class="logo" href="#top">
+          <span class="logo-emblem"><span>CN</span><sup>07</sup></span>
+          <span class="logo-text">CAR<span>NOVA</span><sup>07</sup></span>
+        </a>
+        <button class="drawer-close" id="drawerCloseBtn" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <nav class="drawer-nav">
+        <a href="#collection" class="drawer-link"><span class="link-num">01</span><span class="link-text">Shop Car Parts</span></a>
+        <a href="#atelier" class="drawer-link"><span class="link-num">02</span><span class="link-text">Atelier</span></a>
+        <a href="#experience" class="drawer-link"><span class="link-num">03</span><span class="link-text">Why CarNova</span></a>
+        <a href="#story" class="drawer-link"><span class="link-num">04</span><span class="link-text">Instagram Work</span></a>
+        <a href="#process" class="drawer-link"><span class="link-num">05</span><span class="link-text">How To Order</span></a>
+        <a href="#faq" class="drawer-link"><span class="link-num">06</span><span class="link-text">FAQ & Support</span></a>
+      </nav>
+      <div class="drawer-footer">
+        <a href="https://wa.me/919269442916?text=Hello%20CarNova07%2C%20I%20want%20to%20buy%20car%20decor%20accessories." target="_blank" class="button button-fill w-100 justify-content-center">
+          Buy via WhatsApp <i class="fa-brands fa-whatsapp"></i>
+        </a>
+        <div class="drawer-meta">
+          <span>JAIPUR / DOORSTEP INSTALLATION</span>
+          <a href="https://www.instagram.com/carnova07?utm_source=qr" target="_blank" rel="noreferrer"><i class="fa-brands fa-instagram"></i> @carnova07</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <canvas id="heroCanvas" aria-hidden="true"></canvas>
+      <div class="hero-noise"></div>
+      <div class="hero-image" id="heroImage" role="img" aria-label="Luxury high-performance car cabin in custom studio lighting"></div>
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-hud hero-hud-left" aria-hidden="true">
+        <span class="hud-line"></span>
+        <small>CN07 / OFFICIAL<br>CAR DECOR STORE</small>
+      </div>
+      <div class="hero-hud hero-hud-right" aria-hidden="true">
+        <div class="hud-orbit"><i></i><b>07</b></div>
+        <small>JAIPUR / INDIA<br>INSTANT DISPATCH</small>
+      </div>
+      <div class="hero-scan" aria-hidden="true"></div>
+      <div class="hero-copy container-fluid">
+        <p class="eyebrow reveal"><span></span> LUXURY CAR DECOR & ACCESSORIES STORE</p>
+        <h1 id="hero-title"><span class="reveal-line">Upgrade your car with</span><em class="reveal-line">bespoke decor.</em></h1>
+        <div class="hero-bottom reveal">
+          <p>Buy custom fitment 7D mats, app-controlled ambient LEDs, leather seat covers & carbon fiber accents.<br>Instant direct WhatsApp checkout & Jaipur doorstep installation.</p>
+          <div class="hero-actions">
+            <a href="#collection" class="button button-fill magnetic">Shop Collection <i class="fa-solid fa-cart-arrow-down"></i></a>
+            <a href="https://www.instagram.com/carnova07?utm_source=qr" target="_blank" rel="noreferrer" class="button button-text">View Instagram @carnova07 <i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-meta">
+        <span>INSTAGRAM: @CARNOVA07</span>
+        <span>SCROLL TO SHOP <i class="fa-solid fa-arrow-down-long"></i></span>
+      </div>
+    </section>
+
+    <section class="marquee-section" aria-label="CarNova services">
+      <div class="marquee">
+        <span>7D MATS <b>✦</b> AMBIENT LED LIGHTS <b>✦</b> NAPPA SEAT COVERS <b>✦</b> STEERING WRAPS <b>✦</b> ROLLER SHADES <b>✦</b> DOOR VISORS <b>✦</b> 7D MATS <b>✦</b> AMBIENT LED LIGHTS <b>✦</b> NAPPA SEAT COVERS <b>✦</b> STEERING WRAPS <b>✦</b> ROLLER SHADES <b>✦</b> DOOR VISORS <b>✦</b></span>
+      </div>
+    </section>
+
+    <!-- Products Collection Store -->
+    <section id="collection" class="section collection container-fluid">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow"><span></span> 01 / OFFICIAL CAR PARTS & ACCESSORIES STORE</p>
+          <h2>Buy bespoke<br><em>car decor parts.</em></h2>
+        </div>
+        <p class="section-intro">Select your item below. Click <strong>"Buy on WhatsApp"</strong> for instant order placement, custom color selection, and fitment confirmation for your car model.</p>
+      </div>
+      
+      <div class="product-grid">
+        <!-- Part 1: 7D Mats -->
+        <article class="product-card tilt-card">
+          <div class="product-badge">BESTSELLER</div>
+          <div class="product-visual">
+            <img class="product-photo" src="assets/car_7d_mats.jpg" alt="CarNova07 7D Luxury Diamond Floor Protection Mats">
+            <span class="product-number">01</span>
+          </div>
+          <div class="product-info">
+            <div class="product-header-row">
+              <p>INTERIOR PROTECTION</p>
+              <span class="product-price">₹2,499</span>
+            </div>
+            <h3>7D Diamond Leather Floor Mats</h3>
+            <strong>Custom vehicle contour fitment</strong>
+          </div>
+          <button class="quick-buy" data-product="7D Diamond Leather Floor Mats" data-price="₹2,499">
+            Buy Now on WhatsApp <i class="fa-brands fa-whatsapp"></i>
+          </button>
+        </article>
+
+        <!-- Part 2: Ambient LED Lighting -->
+        <article class="product-card tilt-card">
+          <div class="product-badge">TRENDING</div>
+          <div class="product-visual">
+            <img class="product-photo" src="assets/ambient_led_lighting.jpg" alt="CarNova07 Ambient Fiber Optic LED Lighting Kit">
+            <span class="product-number">02</span>
+          </div>
+          <div class="product-info">
+            <div class="product-header-row">
+              <p>CABIN AMBIENCE</p>
+              <span class="product-price">₹3,999</span>
+            </div>
+            <h3>App-Controlled RGB Ambient Lighting Kit</h3>
+            <strong>64-Color Dual Zone Fiber Optics</strong>
+          </div>
+          <button class="quick-buy" data-product="App-Controlled RGB Ambient Lighting Kit" data-price="₹3,999">
+            Buy Now on WhatsApp <i class="fa-brands fa-whatsapp"></i>
+          </button>
+        </article>
+
+        <!-- Part 3: Nappa Seat Covers -->
+        <article class="product-card tilt-card">
+          <div class="product-badge">LUXURY FIT</div>
+          <div class="product-visual">
+            <img class="product-photo" src="assets/custom_seat_covers.jpg" alt="CarNova07 Premium Nappa Leather Custom Seat Covers">
+            <span class="product-number">03</span>
+          </div>
+          <div class="product-info">
+            <div class="product-header-row">
+              <p>COMFORT SEATING</p>
+              <span class="product-price">₹6,499</span>
+            </div>
+            <h3>Perforated Nappa Leather Seat Covers</h3>
+            <strong>Tailored cushion & sport bolsters</strong>
+          </div>
+          <button class="quick-buy" data-product="Perforated Nappa Leather Seat Covers" data-price="₹6,499">
+            Buy Now on WhatsApp <i class="fa-brands fa-whatsapp"></i>
+          </button>
+        </article>
+
+        <!-- Part 4: Carbon Steering Wrap -->
+        <article class="product-card tilt-card">
+          <div class="product-badge">SPORT TRIMS</div>
+          <div class="product-visual">
+            <img class="product-photo" src="assets/carbon_steering_wrap.jpg" alt="CarNova07 Alcantara Carbon Steering Wheel Wrap">
+            <span class="product-number">04</span>
+          </div>
+          <div class="product-info">
+            <div class="product-header-row">
+              <p>COCKPIT CONTROLS</p>
+              <span class="product-price">₹1,299</span>
+            </div>
+            <h3>Alcantara & Carbon Steering Wrap</h3>
+            <strong>Hand-stitched precision grip</strong>
+          </div>
+          <button class="quick-buy" data-product="Alcantara & Carbon Steering Wrap" data-price="₹1,299">
+            Buy Now on WhatsApp <i class="fa-brands fa-whatsapp"></i>
+          </button>
+        </article>
+
+        <!-- Part 5: Roller Sunshades -->
+        <article class="product-card tilt-card">
+          <div class="product-badge">SUN SHIELD</div>
+          <div class="product-visual">
+            <img class="product-photo" src="assets/roller_sun_shades.jpg" alt="CarNova07 Retractable Roller Window Sunshade Curtains">
+            <span class="product-number">05</span>
+          </div>
+          <div class="product-info">
+            <div class="product-header-row">
+              <p>PRIVACY & SUN PROTECTION</p>
+              <span class="product-price">₹1,899</span>
+            </div>
+            <h3>Magnetic Retractable Roller Sunshades</h3>
+            <strong>UV & heat reduction mesh</strong>
+          </div>
+          <button class="quick-buy" data-product="Magnetic Retractable Roller Sunshades" data-price="₹1,899">
+            Buy Now on WhatsApp <i class="fa-brands fa-whatsapp"></i>
+          </button>
+        </article>
+
+        <!-- Part 6: Carbon Door Visors -->
+        <article class="product-card tilt-card">
+          <div class="product-badge">EXTERIOR</div>
+          <div class="product-visual">
+            <img class="product-photo" src="assets/carbon_door_visors.jpg" alt="CarNova07 Dark Chrome Trim Door Visors Rain Guards">
+            <span class="product-number">06</span>
+          </div>
+          <div class="product-info">
+            <div class="product-header-row">
+              <p>AERODYNAMIC TRIM</p>
+              <span class="product-price">₹1,499</span>
+            </div>
+            <h3>Smoke Black Chrome Door Visors</h3>
+            <strong>Model-specific double-lock guard</strong>
+          </div>
+          <button class="quick-buy" data-product="Smoke Black Chrome Door Visors" data-price="₹1,499">
+            Buy Now on WhatsApp <i class="fa-brands fa-whatsapp"></i>
+          </button>
+        </article>
+      </div>
+
+      <div class="collection-footer">
+        <p>Looking for custom accessories for a specific car model (Fortuner, Thar, Creta, Seltos, Swift, BMW, Audi)? We supply & install all models.</p>
+        <a href="https://www.instagram.com/carnova07?utm_source=qr" target="_blank" rel="noreferrer" class="round-link magnetic" aria-label="View CarNova07 on Instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+      </div>
+    </section>
+
+    <section id="atelier" class="atelier section">
+      <div class="atelier-canvas">
+        <canvas id="orbCanvas"></canvas>
+        <div class="orb-label">ENGINEERED<br>FOR ELEGANCE</div>
+      </div>
+      <div class="atelier-copy">
+        <p class="eyebrow"><span></span> 02 / THE CARNOVA WAY</p>
+        <h2>Genuine quality.<br><em>Guaranteed fitment.</em></h2>
+        <p>Whether ordering 7D custom mats, ambient fiber optic lights, seat covers, or exterior visors, every CarNova part is quality checked and backed by our doorstep installation service in Jaipur.</p>
+        <div class="atelier-points">
+          <div>
+            <b>01</b>
+            <span>Exact Vehicle<br>Measurement</span>
+          </div>
+          <div>
+            <b>02</b>
+            <span>Premium Grade<br>Materials</span>
+          </div>
+          <div>
+            <b>03</b>
+            <span>Jaipur Doorstep<br>Fitting</span>
+          </div>
+        </div>
+        <a href="#process" class="button button-outline magnetic">How Ordering Works <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </section>
+
+    <section id="experience" class="section experience container-fluid">
+      <div class="experience-intro">
+        <p class="eyebrow"><span></span> 03 / WHY CARNOVA07</p>
+        <h2>Why drivers <em>choose us.</em></h2>
+      </div>
+      <div class="experience-list">
+        <article>
+          <span>01</span>
+          <div>
+            <h3>Direct WhatsApp Purchasing</h3>
+            <p>No tedious checkouts. Click buy, select your vehicle make/year, and confirm delivery or doorstep installation instantly.</p>
+          </div>
+          <i class="fa-solid fa-arrow-up-right"></i>
+        </article>
+        <article>
+          <span>02</span>
+          <div>
+            <h3>100% Fitment Guarantee</h3>
+            <p>We verify your car chassis / model year on WhatsApp before dispatch to guarantee zero measurement errors.</p>
+          </div>
+          <i class="fa-solid fa-arrow-up-right"></i>
+        </article>
+        <article>
+          <span>03</span>
+          <div>
+            <h3>Jaipur Doorstep Installation</h3>
+            <p>Get your purchased decor parts professionally installed by our trained technicians right at your home or office parking.</p>
+          </div>
+          <i class="fa-solid fa-arrow-up-right"></i>
+        </article>
+      </div>
+    </section>
+
+    <!-- Vibrant Instagram Work Showcase Banner -->
+    <section id="story" class="insta-showcase-section container-fluid">
+      <div class="insta-showcase-card">
+        <div class="insta-bg-glow"></div>
+        <div class="insta-content">
+          <span class="insta-badge"><i class="fa-brands fa-instagram"></i> @CARNOVA07 OFFICIAL</span>
+          <h2>See live car transformations<br><em>& custom decor builds.</em></h2>
+          <p>Watch daily installation reels, fitment testing, and real vehicle upgrades on our official Instagram page.</p>
+          <div class="insta-actions">
+            <a href="https://www.instagram.com/carnova07?utm_source=qr" target="_blank" rel="noreferrer" class="button button-fill magnetic">
+              Explore Instagram Showcase <i class="fa-brands fa-instagram"></i>
+            </a>
+            <span class="insta-handle">Jaipur Studio & Doorstep Updates</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reviews container-fluid">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow"><span></span> 04 / TESTIMONIALS</p>
+          <h2>Verified buyer<br><em>reviews.</em></h2>
+        </div>
+        <div class="swiper-nav">
+          <button class="prev" aria-label="Previous review"><i class="fa-solid fa-arrow-left"></i></button>
+          <button class="next" aria-label="Next review"><i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+      </div>
+      <div class="swiper review-swiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <article class="review-card">
+              <div class="stars">✦ ✦ ✦ ✦ ✦</div>
+              <blockquote>“Bought the 7D floor mats and ambient lights for my Seltos via WhatsApp. Super quick delivery and the fitting is top class!”</blockquote>
+              <footer>
+                <span class="avatar a1">AK</span>
+                <div><b>Aarav K.</b><small>Kia Seltos owner</small></div>
+              </footer>
+            </article>
+          </div>
+          <div class="swiper-slide">
+            <article class="review-card">
+              <div class="stars">✦ ✦ ✦ ✦ ✦</div>
+              <blockquote>“Ordered custom Nappa seat covers. The doorstep fitting team in Jaipur did an immaculate job. Looks like OEM luxury.”</blockquote>
+              <footer>
+                <span class="avatar a2">RS</span>
+                <div><b>Rohan S.</b><small>Hyundai Creta owner</small></div>
+              </footer>
+            </article>
+          </div>
+          <div class="swiper-slide">
+            <article class="review-card">
+              <div class="stars">✦ ✦ ✦ ✦ ✦</div>
+              <blockquote>“Extremely smooth WhatsApp order experience. Got the roller sunshades & steering wrap delivered in 2 days.”</blockquote>
+              <footer>
+                <span class="avatar a3">VM</span>
+                <div><b>Vikram M.</b><small>Mahindra Thar owner</small></div>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="process" class="section process container-fluid">
+      <div class="process-top">
+        <p class="eyebrow"><span></span> 05 / HOW TO ORDER</p>
+        <h2>Simple 4-step<br><em>buying process.</em></h2>
+      </div>
+      <div class="process-track">
+        <article>
+          <span>01</span>
+          <h3>Click Buy Now</h3>
+          <p>Click the WhatsApp Buy button on any car part you wish to purchase.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Specify Car Model</h3>
+          <p>Tell us your car make, model, and year to confirm exact fitment size.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Select Service</h3>
+          <p>Choose direct doorstep delivery or Jaipur technician installation slot.</p>
+        </article>
+        <article>
+          <span>04</span>
+          <h3>Enjoy Your Upgrade</h3>
+          <p>Experience an elevated cabin feel and superior vehicle aesthetics.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div>
+        <strong>50<span class="small-star">+</span></strong>
+        <span>Car Accessories In Stock</span>
+      </div>
+      <div>
+        <strong>100<span class="small-star">%</span></strong>
+        <span>Exact Fitment Guarantee</span>
+      </div>
+      <div>
+        <strong>5★</strong>
+        <span>Customer Rating</span>
+      </div>
+      <div>
+        <strong>JA<span class="small-star">IPUR</span></strong>
+        <span>Doorstep Fitting Available</span>
+      </div>
+    </section>
+
+    <section id="faq" class="faq-contact container-fluid">
+      <div class="faq">
+        <p class="eyebrow"><span></span> 06 / FREQUENTLY ASKED QUESTIONS</p>
+        <h2>Need help with<br><em>ordering?</em></h2>
+        <div class="accordion" id="faqAccordion">
+          <div class="faq-item active">
+            <button>How does the WhatsApp Buy feature work?<i class="fa-solid fa-chevron-down"></i></button>
+            <p>When you click 'Buy Now on WhatsApp', a pre-filled message with your selected product name and price opens directly in WhatsApp. You can share your car model and address to instantly confirm your order!</p>
+          </div>
+          <div class="faq-item">
+            <button>Do you offer doorstep installation in Jaipur?<i class="fa-solid fa-chevron-down"></i></button>
+            <p>Yes! We provide doorstep fitting across Jaipur for 7D floor mats, ambient lighting kits, seat covers, sunshades, and visors.</p>
+          </div>
+          <div class="faq-item">
+            <button>Can I buy accessories for any car brand (Maruti, Hyundai, Tata, Mahindra, BMW, Audi)?<i class="fa-solid fa-chevron-down"></i></button>
+            <p>Yes, we maintain precision fitments for all major Indian and international car brands and model years.</p>
+          </div>
+        </div>
+      </div>
+
+      <div id="contact" class="contact-card">
+        <p class="eyebrow"><span></span> DIRECT INSTANT ORDER</p>
+        <h2>Order any car part<br><em>via WhatsApp.</em></h2>
+        <p>Enter your details below to start a quick WhatsApp consultation & buy order.</p>
+        <form id="contactForm">
+          <label>
+            <span>Your Name</span>
+            <input required type="text" placeholder="e.g. Aarav Sharma">
+          </label>
+          <label>
+            <span>Your Car Model & Desired Part</span>
+            <input required type="text" placeholder="e.g. Tata Harrier - 7D Mats & Ambient Light">
+          </label>
+          <button class="button button-fill magnetic w-100 justify-content-center" type="submit">
+            Order via WhatsApp <i class="fa-brands fa-whatsapp"></i>
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main container-fluid">
+      <div class="footer-grid">
+        <!-- Brand Column -->
+        <div class="footer-col brand-col">
+          <a class="logo" href="#top">
+            <span class="logo-emblem"><span>CN</span><sup>07</sup></span>
+            <span class="logo-text">CAR<span>NOVA</span><sup>07</sup></span>
+          </a>
+          <p class="footer-bio">Jaipur’s premier luxury car decor & custom interior atelier. Bespoke 7D mats, ambient fiber optic lighting, seat covers & doorstep fitting.</p>
+          <div class="footer-badges">
+            <span class="badge-item"><i class="fa-solid fa-shield-halved"></i> 100% Fitment Guarantee</span>
+            <span class="badge-item"><i class="fa-solid fa-truck-fast"></i> Jaipur Doorstep Fitting</span>
+          </div>
+        </div>
+
+        <!-- Quick Links Column -->
+        <div class="footer-col links-col">
+          <h4 class="footer-heading">Top Categories</h4>
+          <ul>
+            <li><a href="#collection">7D Diamond Floor Mats</a></li>
+            <li><a href="#collection">App-Controlled RGB Ambient Lights</a></li>
+            <li><a href="#collection">Perforated Nappa Seat Covers</a></li>
+            <li><a href="#collection">Alcantara Steering Wraps</a></li>
+            <li><a href="#collection">Retractable Window Roller Shades</a></li>
+            <li><a href="#collection">Smoke Black Chrome Door Visors</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact & Order Column -->
+        <div class="footer-col contact-col">
+          <h4 class="footer-heading">Order & Location</h4>
+          <p class="contact-info"><i class="fa-solid fa-location-dot"></i> Studio & Doorstep Fitting — Jaipur, Rajasthan</p>
+          <p class="contact-info"><i class="fa-brands fa-whatsapp"></i> WhatsApp Order: +91 92694 42916</p>
+          <div class="footer-socials">
+            <a href="https://www.instagram.com/carnova07?utm_source=qr" target="_blank" rel="noreferrer" class="social-btn instagram-btn">
+              <i class="fa-brands fa-instagram"></i> Follow @carnova07
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom container-fluid">
+      <div class="footer-bottom-inner">
+        <span>© 2026 CARNOVA07 AUTOMOTIVE ATELIER. ALL RIGHTS RESERVED.</span>
+        <a href="#top" class="back-top-btn">BACK TO TOP <i class="fa-solid fa-arrow-up"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
